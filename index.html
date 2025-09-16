@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Website</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <div class="left-side">
+                <p><img src="./images/" alt=""></p>
+            </div>
+
+            <div class="right-side">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="projects.html">Projects</a>
+                <a href="#contact-us">Contact Me</a>
+            </div>
+
+        </nav>
+    </header>
+
+    <main>
+        <h1><span id="heading-1"></span></h1>
+
+        <section class="left-right">
+            <div class="left-align">
+                <!-- <p id="para-1">Hello, my name is <span class="auto-type">Samir</span></p>
+                <p id="para-3">& I'm passionate<br> <span id="element"></span>
+                </p> -->
+                <p><span id="span-1">Hello,</span><br> <span>I'm Samir</span> <br></p>
+                <p>My journey before this day.</p>
+
+                <div class="buttons">
+                    <button><a href="./docs/SAMIR ALAMEmail - Copy.docx" download="Samir_Alam" class="resume-btn">
+                            Download CV
+                        </a>
+                    </button>
+                    <button class="git-hub"><a href="https://github.com/Samir-21200354" target="_blank"
+                            class="github-btn">
+                            <i class="fab fa-github"></i> GitHub
+                        </a></button>
+                </div>
+            </div>
+
+            <div class="right-align">
+                <img src="./images/software-engineer-graphic-clipart-design-free-png.webp" alt="">
+            </div>
+        </section>
+
+        <!-- <h2 class="journey">Journey</h2>
+
+
+        <section class="line">
+
+            <div class="horizontal-line">
+                <div class="lines">
+                    <div class="line-1">
+                        <div class="title">1st Year</div>
+                        <div class="paragraph">
+                            <p>C programming language</p>
+                        </div>
+                    </div>
+                    <div class="line-2">
+                        <div class="title">2nd Year</div>
+                        <div class="paragraph">
+                            <p>C++ programming language
+                            <details>{"Learn concepts": 'Object', 'Class'}</details>
+                            </p>
+
+                        </div>
+                    </div>
+                    <div class="line-3">
+                        <div class="title">3rd Year</div>
+                        <div class="paragraph">
+                            <p>Java & Python programming language</p>
+                        </div>
+                    </div>
+                    <div class="line-4">
+                        <div class="title">4th Year</div>
+                        <div class="paragraph">
+                            <p>HTML, CSS & JavaScript </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section> -->
+
+
+        <!-- Contact Me -->
+        <div class="container">
+            <div class="sub-container1">
+                <div class="heading-title">
+                    <h1 id="contact-us">Contact Me</h1>
+                </div>
+
+                <div class="content">
+                    <p>mrsamiralam21@gmail.com</p>
+                    <p>+91 9031976507</p>
+                </div>
+            </div>
+
+            <form action="">
+                <div class="sub-container2">
+                    <input type="text" class="input" placeholder="Your Name">
+                    <input type="text" class="input" placeholder="Your Email">
+                    <input type="text" class="input" placeholder="Your Message">
+                    <button class="button">Submit</button>
+                </div>
+            </form>
+        </div>
+    </main>
+
+    <footer>
+        <p> Explore All The Useful Links:
+        </p>
+        <div class="footer-links1">
+            <ul>
+                <a href="index.html">
+                    <li>Home</li>
+                </a>
+                <a href="index.html">
+                    <li>About</li>
+                </a>
+                <a href="index.html">
+                    <li>Projects</li>
+                </a>
+                <a href="index.html">
+                    <li>Contact Me</li>
+                </a>
+            </ul>
+        </div>
+
+        <div class="footer-links2">
+            <ul>
+                <a href="https://drive.google.com/file/d/1rL6eSnNTJyRplub-fGqW1m-uQOV4XejH/view?usp=sharing">
+                    <li>Resume</li>
+                </a>
+                <a href="https://github.com/Samir-21200354">
+                    <li>Github</li>
+                </a>
+                <a href="https://www.linkedin.com/in/samiralam2105/">
+                    <li>LinkedIn</li>
+                </a>
+                <a href="mrsamiralam21@gmail.com">
+                    <li>Email</li>
+                </a>
+            </ul>
+        </div>
+    </footer>
+
+    <!-- <script src="java_script.js" defer></script> -->
+
+</body>
+
+<script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+
+<!-- Setup and start animation! -->
+<script>
+    var typed = new Typed('#heading-1', {
+        strings: ['Web Developer'],
+        typeSpeed: 50,
+    });
+</script>
+
+</html>
